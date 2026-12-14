@@ -13,7 +13,7 @@
   "dependencies": {
     "@bsh/edge": "workspace:*",
     "@bsh/scribbit-fee-oracle": "workspace:*",
-    "@hono/node-server": "^2.1.1",
+    "@hono/node-server": "^2.1.11",
     "hono": "^4.13.8",
     "tsx": "^4.23.15"
   },
@@ -21,7 +21,7 @@
     "@types/node": "^22",
     "ajv": "^8.20.0",
     "typescript": "^5",
-    "vitest": "^5.0.1",
+    "vitest": "^5.1.2",
     "yaml": "^2.9.1"
   },
   "main": "./src/index.ts",
