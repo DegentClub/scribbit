@@ -13,18 +13,18 @@
   "dependencies": {
     "@bsh/edge": "workspace:*",
     "@bsh/scribbit-playground-kit": "workspace:*",
-    "@hono/node-server": "^2.1.1",
-    "@noble/hashes": "^2.4.0",
-    "@scure/btc-signer": "^2.4.1",
+    "@hono/node-server": "^2.1.13",
+    "@noble/hashes": "^2.5.1",
+    "@scure/btc-signer": "^2.5.0",
     "hono": "^4.13.8",
-    "tsx": "^4.23.15"
+    "tsx": "^4.23.16"
   },
   "devDependencies": {
-    "@noble/curves": "^2.4.0",
+    "@noble/curves": "^2.5.1",
     "@types/node": "^22",
     "ajv": "^8.20.0",
     "typescript": "^5",
-    "vitest": "^5.0.1",
+    "vitest": "^5.1.2",
     "yaml": "^2.9.1"
   },
   "main": "./src/index.ts",

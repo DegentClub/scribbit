@@ -12,17 +12,17 @@
     "conformance:serve": "tsx conformance/build.ts && tsx conformance/serve.ts"
   },
   "dependencies": {
-    "@scure/base": "^2.4.0",
-    "@scure/btc-signer": "^2.4.1"
+    "@scure/base": "^2.5.1",
+    "@scure/btc-signer": "^2.5.0"
   },
   "devDependencies": {
     "typescript": "^5",
-    "vitest": "^5.0.1",
+    "vitest": "^5.1.2",
     "@types/node": "^22",
     "jsdom": "^30.1.1",
     "esbuild": "^0.28.2",
-    "playwright-core": "1.56.1",
-    "tsx": "^4.23.15"
+    "playwright-core": "1.66.1",
+    "tsx": "^4.23.16"
   },
   "main": "./src/index.ts",
   "types": "./src/index.ts",
