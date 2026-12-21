@@ -16,15 +16,15 @@
   "dependencies": {
     "@bsh/inscription": "workspace:*",
     "@bsh/scribbit-fee-oracle": "workspace:*",
-    "tsx": "^4.23.15"
+    "tsx": "^4.23.16"
   },
   "devDependencies": {
     "typescript": "^5",
-    "vitest": "^5.0.1",
+    "vitest": "^5.1.2",
     "@types/node": "^22",
-    "@noble/curves": "^2.4.0",
-    "@scure/base": "^2.4.0",
-    "@scure/btc-signer": "^2.4.1"
+    "@noble/curves": "^2.5.1",
+    "@scure/base": "^2.5.1",
+    "@scure/btc-signer": "^2.5.0"
   },
   "main": "./src/index.ts",
   "types": "./src/index.ts",
